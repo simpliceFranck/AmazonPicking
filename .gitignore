@@ -1,0 +1,16 @@
+# Environnements
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Coverage
+htmlcov/
+.coverage
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store

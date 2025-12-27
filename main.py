@@ -1,19 +1,8 @@
-"""
-amazon_picker/
-│
-├── grid.py           → Entrepôt + obstacles
-├── astar.py          → A* humain optimisé
-├── distance_cache.py → Mémoire des distances
-├── order.py          → Commandes Amazon
-├── optimizer.py      → Optimisation du picking
-└── main.py           → Scénarios réels
-"""
-
-from grid import Grid
-from astar import AStar
-from distance_cache import DistanceCache
-from order import Order
-from optimizer import PickingOptimizer
+from AmazonPicking.grid import Grid
+from AmazonPicking.astar import AStar
+from AmazonPicking.distance_cache import DistanceCache
+from AmazonPicking.order import Order
+from AmazonPicking.optimizer import PickingOptimizer
 
 if __name__ == '__main__':
     # Obstacles (rayonnages)

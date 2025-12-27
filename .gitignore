@@ -14,3 +14,6 @@ htmlcov/
 .vscode/
 .idea/
 .DS_Store
+
+# Explication code
+explications/
